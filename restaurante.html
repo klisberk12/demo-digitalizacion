@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fotos propias de un Burger King en España: cómo llega un pedido del quiosco, la app o la barra a la cocina y al cliente.">
+  <title>Mi restaurante | Burger King: de la parrilla a la app</title>
+  <link rel="icon" href="img/logo-burger-king.png">
+  <!-- Primero Bootstrap, después las fuentes y los estilos del proyecto. -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- Navegación común. Bootstrap controla el menú plegable en móviles. -->
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">
+        <img src="img/logo-burger-king.png" width="569" height="620" alt=""> Burger King
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+              aria-expanded="false" aria-label="Mostrar u ocultar la navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="empresa.html">La empresa</a></li>
+          <li class="nav-item"><a class="nav-link" href="hitos.html">Hitos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="restaurante.html" aria-current="page">Mi restaurante</a></li>
+          <li class="nav-item"><a class="nav-link" href="fuentes.html">Fuentes</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="contenido" tabindex="-1">
+    <section class="page-intro" aria-labelledby="titulo-pagina">
+      <div class="container">
+        <p class="hero-kicker mb-2">Fotos propias</p>
+        <h1 id="titulo-pagina" class="page-title">Así funciona en mi restaurante</h1>
+        <p class="intro mb-0">Trabajo en un Burger King, así que hice fotos dentro para enseñar cómo va un pedido desde que el cliente lo hace hasta que se lo lleva. Pulsa cualquier foto para verla en grande.</p>
+      </div>
+    </section>
+    <section class="section-space" aria-labelledby="paso-1">
+      <div class="container">
+        <p class="nota lead-text">Todas las fotos de esta página son mías. En la de la pantalla de previsión tapé la cifra de ventas, porque es un dato interno, y en ninguna salen caras ni datos de clientes.</p>
+
+        <h2 id="paso-1" class="section-title mt-4"><span class="paso-num">1</span>El cliente hace el pedido</h2>
+        <p class="lead-text">Hay tres formas de pedir. La más usada es el <strong>quiosco</strong>: eliges en la pantalla, pagas con tarjeta en el datáfono de abajo y, si tienes la app, escaneas tu código para sumar coronas. La segunda es la <strong>app</strong>, desde donde pides a domicilio o para recoger. En España el programa de puntos se llama MyBK, algo parecido al Royal Perks de EE. UU. del <a href="hitos.html">hito 6</a>.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-sm-6 col-lg-4"><figure class="figura recorte vertical ">
+  <a class="js-foto" href="img/foto-10.jpg"><img src="img/foto-10.jpg" width="979" height="1300" loading="lazy" alt="Quiosco de autopedido de Burger King con pantalla táctil, lector de código y datáfono"></a>
+  <figcaption>Foto 10. Quiosco de autopedido con pago con tarjeta y lector del código de la app.</figcaption>
+</figure></div><div class="col-sm-6 col-lg-4"><figure class="figura recorte vertical ">
+  <a class="js-foto" href="img/foto-11.jpg"><img src="img/foto-11.jpg" width="583" height="1300" loading="lazy" alt="Captura de la app de Burger King con las coronas de MyBK y el botón Comenzar pedido"></a>
+  <figcaption>Foto 11. La app de Burger King en mi móvil, con las coronas de MyBK.</figcaption>
+</figure></div></div>
+        <p class="lead-text">La tercera forma es pedir en la <strong>barra</strong>, donde el trabajador lo mete en el TPV. El programa que usamos se llama WinRest y sirve para cobrar y también para que los trabajadores fichemos. Cuando metes un pedido eliges de qué tipo es: comer aquí, para llevar, delivery, quiosco o AutoKing. Cada tipo tiene sus propios números de pedido, así que en cocina sabes de dónde viene un pedido solo con mirar el número.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-8 col-lg-6"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-14.jpg"><img src="img/foto-14.jpg" width="1300" height="979" loading="lazy" alt="Pantalla del TPV WinRest con la selección de tipo de pedido: eat in, take away, delivery, kiosk y drive through"></a>
+  <figcaption>Foto 14. El TPV de barra: aquí se cobra, se ficha y se elige el tipo de pedido.</figcaption>
+</figure></div></div>
+      </div>
+    </section>
+
+    <section class="section-space section-alt" aria-labelledby="paso-2">
+      <div class="container">
+        <h2 id="paso-2" class="section-title"><span class="paso-num">2</span>El pedido llega a cocina</h2>
+        <p class="lead-text">En cuanto el pedido se paga, el sistema lo manda solo a las pantallas de cocina, y cada pantalla enseña solo lo que le toca. La de la parrilla (la que pone “Whopper”) muestra las hamburguesas, y la de fritos muestra los aros, las patatas y esas cosas. En la foto 7 se ve que los pedidos 45 y 41 vienen del quiosco porque pone “Kiosk”, y el reloj marca el tiempo que lleva cada uno.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-6"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-07.jpg"><img src="img/foto-07.jpg" width="1300" height="979" loading="lazy" alt="Pantalla de cocina WinRest llamada Whopper con los pedidos 45 y 41 que vienen del quiosco"></a>
+  <figcaption>Foto 7. Pantalla de la parrilla: le llegan los pedidos con lo que hay que preparar.</figcaption>
+</figure></div><div class="col-md-6"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-09.jpg"><img src="img/foto-09.jpg" width="1300" height="979" loading="lazy" alt="Pantalla de fritos vacía colgada en la pared de la cocina, al lado de un reloj rojo"></a>
+  <figcaption>Foto 9. Pantalla de fritos. Está vacía porque en ese momento no había pedidos.</figcaption>
+</figure></div></div>
+        <p class="lead-text">No siempre están encendidas todas las pantallas. En la configuración del TPV hay varios <strong>modelos</strong>: el 0 solo usa la primera pantalla de cocina, el 1 también enciende la de fritos, el 2 añade la pantalla de mesa secundaria, y así. Se elige el modelo según las pantallas que hagan falta en ese momento.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-8 col-lg-6"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-15.jpg"><img src="img/foto-15.jpg" width="1300" height="979" loading="lazy" alt="Pantalla del TPV para seleccionar la configuración local de impresión, con el modelo 0 elegido"></a>
+  <figcaption>Foto 15. Elegir el modelo en el TPV, que decide qué pantallas de cocina funcionan.</figcaption>
+</figure></div></div>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="paso-3">
+      <div class="container">
+        <h2 id="paso-3" class="section-title"><span class="paso-num">3</span>Se cocina</h2>
+        <p class="lead-text">La carne se hace en el <strong>broiler</strong>, que es la versión actual de la parrilla con cadena que se inventaron McLamore y Edgerton en 1954 (el <a href="hitos.html">hito 1</a>). Pones la carne en la cadena de arriba, pasa por el fuego y cae sola a las bandejas de abajo, ya hecha. Tiene una pantallita a la derecha para elegir lo que vas a hacer, por ejemplo Whopper o burger normal. O sea, la idea de 1954 sigue siendo la misma, pero ahora con pantalla táctil.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-4"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-01.jpg"><img src="img/foto-01.jpg" width="1300" height="979" loading="lazy" alt="Broiler Nieco de acero inoxidable con su cadena y una pantalla táctil a la derecha"></a>
+  <figcaption>Foto 1. El broiler entero, de la marca Nieco.</figcaption>
+</figure></div><div class="col-md-4"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-02.jpg"><img src="img/foto-02.jpg" width="1300" height="979" loading="lazy" alt="Detalle de la cadena del broiler donde se coloca la carne cruda"></a>
+  <figcaption>Foto 2. La cadena donde se pone la carne cruda.</figcaption>
+</figure></div><div class="col-md-4"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-03.jpg"><img src="img/foto-03.jpg" width="1300" height="979" loading="lazy" alt="Bandejas negras debajo del broiler donde cae la carne ya hecha"></a>
+  <figcaption>Foto 3. Las bandejas donde cae la carne ya hecha.</figcaption>
+</figure></div></div>
+        <p class="lead-text">Para no ir siempre a contrarreloj hay una pantalla llamada <strong>PLS</strong>, que calcula cuánto se va a vender en el día y te dice, cada media hora, cuántas unidades de cada producto hay que tener preparadas (burger, crispy, whopper, nuggets…). Encaja con el sistema de previsión de demanda de RBE que comento en <a href="empresa.html">La empresa</a>. Así la cocina ya está lista antes de que entren los pedidos.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-6 col-lg-4"><figure class="figura recorte vertical ">
+  <a class="js-foto" href="img/foto-08.jpg"><img src="img/foto-08.jpg" width="979" height="1300" loading="lazy" alt="Pantalla vertical PLS con la previsión de producción por franjas de media hora; la cifra de ventas está difuminada"></a>
+  <figcaption>Foto 8. Pantalla PLS con la previsión por franjas de media hora. Tapé la cifra de ventas.</figcaption>
+</figure></div></div>
+      </div>
+    </section>
+
+    <section class="section-space section-alt" aria-labelledby="paso-4">
+      <div class="container">
+        <h2 id="paso-4" class="section-title"><span class="paso-num">4</span>Se monta y se entrega</h2>
+        <p class="lead-text">En la barra hay otra pantalla con el pedido completo, para que el compañero sepa qué tiene que meter: bebidas, fritos y hamburguesas, y si lleva juguete, salsas o hasta alguna camiseta de promoción. Al lado hay una tablet que enseña en qué estado está cada pedido (<strong>No abonado, Preparación y Listo</strong>) y cuánto tiempo lleva. Desde ahí se llama al cliente cuando está listo y se quita el pedido de la lista.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-6"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-13.jpg"><img src="img/foto-13.jpg" width="975" height="1300" loading="lazy" alt="Pantalla de montaje de sala y quiosco con los pedidos 45 y 41 y sus bebidas, hamburguesas y patatas"></a>
+  <figcaption>Foto 13. Pantalla de montaje de sala y quiosco, con todo lo que lleva cada pedido.</figcaption>
+</figure></div><div class="col-md-6"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-12.jpg"><img src="img/foto-12.jpg" width="1300" height="975" loading="lazy" alt="Tablet de barra con las columnas No abonado, Preparación y Listo y los pedidos 45 y 41"></a>
+  <figcaption>Foto 12. Tablet de barra con el estado de cada pedido y su tiempo.</figcaption>
+</figure></div></div>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="paso-5">
+      <div class="container">
+        <h2 id="paso-5" class="section-title"><span class="paso-num">5</span>Los pedidos a domicilio</h2>
+        <p class="lead-text">Los pedidos de delivery tienen su propio puesto. Ahí está el <strong>coordinador de delivery</strong>, con un ordenador, las impresoras de tickets, las bolsas y las salsas. Cuando el pedido está listo, el repartidor lo recoge por una <strong>puerta con ventanilla</strong> que da a la sala, así no tiene que entrar en la cocina ni ponerse en la cola de la barra. Y al final, el cliente puede dejar una reseña escaneando un QR que hay en el local.</p>
+        <div class="row g-3 g-lg-4 my-2 justify-content-center"><div class="col-md-4"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-04.jpg"><img src="img/foto-04.jpg" width="1300" height="979" loading="lazy" alt="Puesto del coordinador de delivery con ordenador, impresoras de tickets, bolsas y cajas de salsas"></a>
+  <figcaption>Foto 4. El puesto del coordinador de delivery.</figcaption>
+</figure></div><div class="col-md-4"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-05.jpg"><img src="img/foto-05.jpg" width="979" height="1300" loading="lazy" alt="Puerta de madera con una ventanilla por donde los repartidores recogen los pedidos"></a>
+  <figcaption>Foto 5. La puerta por donde los repartidores recogen los pedidos.</figcaption>
+</figure></div><div class="col-md-4"><figure class="figura recorte ">
+  <a class="js-foto" href="img/foto-06.jpg"><img src="img/foto-06.jpg" width="979" height="1300" loading="lazy" alt="Cartel de Burger King con un código QR y el texto Deja tu reseña"></a>
+  <figcaption>Foto 6. Cartel con QR para dejar reseña.</figcaption>
+</figure></div></div>
+      </div>
+    </section>
+
+    <section class="section-space section-alt" aria-labelledby="titulo-antes-despues">
+      <div class="container">
+        <h2 id="titulo-antes-despues" class="section-title">Antes y ahora</h2>
+        <p class="lead-text">Casi nadie apunta nada a mano. El pedido entra por un sitio (quiosco, app, barra, AutoKing o delivery), el sistema lo reparte solo a cada pantalla y cada persona ve únicamente su parte. Aquí lo comparo con cómo se trabajaba sin pantallas.</p>
+        <figure class="figura ">
+  <a class="js-foto" href="img/esquema-antes-despues.jpg"><img src="img/esquema-antes-despues.jpg" width="3200" height="2000" loading="lazy" alt="Esquema que compara cómo llega un pedido a la cocina antes y ahora: tarea, tecnología, información que circula y qué cambió para las personas"></a>
+  <figcaption>Esquema antes y después. Hecho con IA (Claude) a partir de mi dossier y revisado por mí. El “antes” es una descripción general, no un dato de una fuente oficial.</figcaption>
+</figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie común a todas las páginas. -->
+  <footer class="site-footer mt-auto">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <span class="fw-bold">Klisber Bohorquez · 2.º DAM · Planeta FP</span>
+      <small>Proyecto Digitalización · Primera evaluación · <span id="anioActual">2026</span> ·
+        Trabajo de clase sin relación oficial con Burger King · <a href="fuentes.html">Fuentes</a></small>
+    </div>
+  </footer>
+
+  <!-- Visor de fotos (lo usa js/script.js). -->
+  <div class="modal fade modal-foto" id="visorFoto" tabindex="-1" aria-labelledby="visorFotoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h2 class="modal-title h6" id="visorFotoTitulo">Foto</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body pt-0"><img alt=""></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- El bundle activa los componentes con atributos data-bs-*. -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+          crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

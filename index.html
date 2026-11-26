@@ -3,22 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Demo Proyecto, sitio de demostración sobre diseño y desarrollo web.">
-  <title>Inicio | Demo Proyecto</title>
-  <!-- Primero Bootstrap, después los estilos del proyecto. -->
+  <meta name="description" content="Trabajo sobre la evolución tecnológica de Burger King: historia, hitos y cómo llega un pedido a la cocina.">
+  <title>Inicio | Burger King: de la parrilla a la app</title>
+  <link rel="icon" href="img/logo-burger-king.png">
+  <!-- Primero Bootstrap, después las fuentes y los estilos del proyecto. -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
         rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
         crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="d-flex flex-column min-vh-100">
   <a class="visually-hidden-focusable skip-link" href="#contenido">Saltar al contenido</a>
 
   <!-- Navegación común. Bootstrap controla el menú plegable en móviles. -->
-  <nav class="navbar navbar-expand-md fixed-top site-nav" aria-label="Navegación principal">
+  <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navegación principal">
     <div class="container">
       <a class="navbar-brand brand" href="index.html">
-        <span class="brand-mark" aria-hidden="true"></span> Demo Proyecto
+        <img src="img/logo-burger-king.png" width="569" height="620" alt=""> Burger King
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
               data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
@@ -26,85 +30,129 @@
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="menuPrincipal">
-        <ul class="navbar-nav ms-auto gap-md-2">
+        <ul class="navbar-nav ms-auto gap-lg-1">
           <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="servicios.html">Servicios</a></li>
-          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          <li class="nav-item"><a class="nav-link" href="empresa.html">La empresa</a></li>
+          <li class="nav-item"><a class="nav-link" href="hitos.html">Hitos</a></li>
+          <li class="nav-item"><a class="nav-link" href="restaurante.html">Mi restaurante</a></li>
+          <li class="nav-item"><a class="nav-link" href="fuentes.html">Fuentes</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <main id="contenido" tabindex="-1">
-    <!-- Hero con dos columnas a partir de pantallas grandes. -->
     <section class="hero" aria-labelledby="titulo-inicio">
       <div class="container">
         <div class="row align-items-center g-4 g-lg-5">
-          <div class="col-lg-6">
-            <h1 id="titulo-inicio" class="hero-title">Diseñamos webs <span>fáciles de usar.</span></h1>
+          <div class="col-lg-7">
+            <p class="hero-kicker mb-3">Proyecto Digitalización · Primera evaluación</p>
+            <h1 id="titulo-inicio" class="hero-title">De la parrilla de 1954 <span>al pedido por la app</span></h1>
             <p class="intro mt-4 mb-4">
-              Creamos sitios claros, accesibles y adaptados a cada pantalla.
+              Cómo la tecnología ha cambiado la forma de cocinar, de pedir y de vender en Burger King.
+              Lo cuento con fuentes oficiales y con fotos del restaurante donde trabajo.
             </p>
-            <a class="btn btn-accent btn-lg" href="servicios.html">
-              Explorar servicios <span aria-hidden="true">→</span>
-            </a>
+            <div class="d-flex flex-wrap gap-2">
+              <a class="btn btn-bk-light btn-lg" href="hitos.html">Ver los 7 hitos <span aria-hidden="true">→</span></a>
+              <a class="btn btn-outline-light btn-lg rounded-pill" href="restaurante.html">Así funciona por dentro</a>
+            </div>
           </div>
-          <div class="col-lg-6">
-            <!-- Sustituye la imagen de ejemplo y actualiza su texto alternativo. -->
-            <div class="hero-media">
-              <img src="img/estudio-demo.jpg" width="1280" height="854" class="img-fluid"
-                   alt="Pasillo de un estudio con salas acristaladas">
+          <div class="col-lg-5">
+            <div class="hero-logo">
+              <img src="img/logo-burger-king.png" width="569" height="620" alt="Logo actual de Burger King">
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Una columna en móvil y tres a partir del breakpoint md. -->
-    <section class="section-space" aria-labelledby="titulo-areas">
+    <section class="section-space" aria-labelledby="titulo-pregunta">
       <div class="container">
-        <h2 id="titulo-areas" class="section-title mb-4">Qué hacemos</h2>
-        <div class="row row-cols-1 row-cols-md-3 g-3 g-lg-4">
-          <div class="col">
-            <article class="card service-card h-100">
-              <div class="card-body p-4">
-                <h3 class="h5 fw-bold">Diseño de interfaces</h3>
-                <p class="mb-0">Damos forma a pantallas que ayudan a encontrar la información y completar tareas.</p>
-              </div>
-            </article>
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-7">
+            <h2 id="titulo-pregunta" class="section-title">De qué va este trabajo</h2>
+            <p class="lead-text">La pregunta del proyecto es: <em>¿cómo ha cambiado la tecnología la forma de trabajar, vender y generar valor de la empresa, y qué mejora digital le propondríamos para el futuro?</em></p>
+            <p class="lead-text mb-0">A mí me tocó Burger King. El proceso en el que me fijo en todo el trabajo es <strong>cómo llega un pedido a la cocina</strong>, da igual si lo haces en el mostrador, en el quiosco táctil o desde la app.</p>
           </div>
-          <div class="col">
-            <article class="card service-card h-100">
-              <div class="card-body p-4">
-                <h3 class="h5 fw-bold">Desarrollo web</h3>
-                <p class="mb-0">Convertimos el diseño en páginas que se adaptan a móviles, tablets y ordenadores.</p>
-              </div>
-            </article>
+          <div class="col-lg-5">
+            <div class="callout">
+              <p class="hero-kicker mb-1" style="color: var(--rojo)">El dato que más me llamó la atención</p>
+              <p class="mb-0 fs-5">En España, casi el <strong>90 % de los pedidos</strong> ya entran por canales digitales: app, quioscos y delivery. Casi nada de lo que llega a cocina lo ha escrito un empleado.</p>
+            </div>
           </div>
-          <div class="col">
-            <article class="card service-card h-100">
-              <div class="card-body p-4">
-                <h3 class="h5 fw-bold">Accesibilidad</h3>
-                <p class="mb-0">Revisamos la legibilidad, los contrastes y la navegación con teclado.</p>
-              </div>
-            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space section-alt" aria-labelledby="titulo-ficha">
+      <div class="container">
+        <h2 id="titulo-ficha" class="section-title">La ficha rápida</h2>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 g-lg-4">
+          <div class="col"><article class="card card-bk h-100"><div class="card-body p-4">
+            <h3>Dónde y cuándo</h3><p class="mb-0">Empezó como Insta-Burger King en Jacksonville (Florida) en 1953. El Burger King que conocemos arranca en Miami el 4 de diciembre de 1954.</p></div></article></div>
+          <div class="col"><article class="card card-bk h-100"><div class="card-body p-4">
+            <h3>Fundadores</h3><p class="mb-0">Keith J. Kramer y Matthew Burns con el Insta-Burger King, y después James McLamore y David Edgerton, que montan Burger King.</p></div></article></div>
+          <div class="col"><article class="card card-bk h-100"><div class="card-body p-4">
+            <h3>A qué se dedica</h3><p class="mb-0">Comida rápida, sobre todo hamburguesas hechas a la parrilla.</p></div></article></div>
+          <div class="col"><article class="card card-bk h-100"><div class="card-body p-4">
+            <h3>De quién es</h3><p class="mb-0">De Restaurant Brands International (RBI), con sede en Miami. También es dueña de Tim Hortons, Popeyes y Firehouse Subs.</p></div></article></div>
+          <div class="col"><article class="card card-bk h-100"><div class="card-body p-4">
+            <h3>Lo grande que es</h3><p class="mb-0">19.900 restaurantes en 126 países y territorios a finales de 2025.</p></div></article></div>
+          <div class="col"><article class="card card-bk h-100"><div class="card-body p-4">
+            <h3>Cómo gana dinero</h3><p class="mb-0">Con franquicias. Según RBI, más del 95 % de los restaurantes del grupo son de franquiciados.</p></div></article></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" aria-labelledby="titulo-historia">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <h2 id="titulo-historia" class="section-title">Cómo empezó todo</h2>
+            <p>Algo curioso es que Burger King no nace en 1954, como pone en su logo, sino un año antes. En 1953 Keith Kramer y Matthew Burns abrieron en Jacksonville el Insta-Burger King. Se llamaba así por la máquina con la que cocinaban, el <em>Insta-Broiler</em>, una especie de horno con cinta que hacía muchas hamburguesas a la vez. La idea era básicamente copiar lo que hacían los hermanos McDonald en California: poca carta, precios baratos y servir rápido.</p>
+            <p>En 1954 entran McLamore y Edgerton, que cogen una franquicia y abren su local en Miami. El problema era que el Insta-Broiler se rompía cada dos por tres, así que se inventaron su propia parrilla de llama con una cadena que movía la carne. Además le dejaba las marcas de parrilla, y eso al final se convirtió en lo que diferencia a Burger King. En 1959 compran los derechos de todo el país y la empresa pasa a llamarse Burger King.</p>
+            <p>Al principio vendían hamburguesas, patatas, refrescos y batidos, pensando en la gente de después de la guerra, que quería comer rápido y gastando poco. En 1957 sacaron el Whopper, que era más grande y costaba 37 centavos. Desde ahí fueron creciendo con franquicias: Puerto Rico en 1963 y, en 1975, Madrid, que fue su primer restaurante en Europa.</p>
+            <h3 class="mt-4">Cómo vende hoy</h3>
+            <p class="mb-0">Hoy Burger King casi no lleva restaurantes directamente. RBI les cobra a los franquiciados por usar la marca, y a cambio les da el menú, la forma de trabajar, la tecnología y la publicidad. El cliente puede pedir en el mostrador, en los quioscos táctiles, desde la app o la web, en el AutoKing (el drive-thru) o a domicilio.</p>
+          </div>
+          <div class="col-lg-5">
+            <figure class="figura ">
+  <a class="js-foto" href="img/imagen-marca.jpg"><img src="img/imagen-marca.jpg" width="720" height="404" loading="lazy" alt="Panel con la imagen de marca de Burger King: logo, colores, tipografía, iconos y el lema Home of the Whopper"></a>
+  <figcaption>La imagen de marca actual de Burger King: logo, colores, tipografía e iconos.</figcaption>
+</figure>
+            <p class="nota mt-4 mb-0">Fuentes de esta página: RBI Form 10-K 2025, Wikipedia (History of Burger King), Encyclopedia.com y L’Express Franchise. Las tienes todas enlazadas en <a href="fuentes.html">Fuentes</a>.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Pie común a las tres páginas. -->
+  <!-- Pie común a todas las páginas. -->
   <footer class="site-footer mt-auto">
     <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
-      <span class="fw-semibold">Demo Proyecto</span>
-      <small>Sitio de demostración</small>
+      <span class="fw-bold">Klisber Bohorquez · 2.º DAM · Planeta FP</span>
+      <small>Proyecto Digitalización · Primera evaluación · <span id="anioActual">2026</span> ·
+        Trabajo de clase sin relación oficial con Burger King · <a href="fuentes.html">Fuentes</a></small>
     </div>
   </footer>
+
+  <!-- Visor de fotos (lo usa js/script.js). -->
+  <div class="modal fade modal-foto" id="visorFoto" tabindex="-1" aria-labelledby="visorFotoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h2 class="modal-title h6" id="visorFotoTitulo">Foto</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body pt-0"><img alt=""></div>
+      </div>
+    </div>
+  </div>
 
   <!-- El bundle activa los componentes con atributos data-bs-*. -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
           integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
           crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
 </body>
 </html>

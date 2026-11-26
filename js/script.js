@@ -1,33 +1,34 @@
 "use strict";
 
-const form = document.querySelector("#formularioContacto");
-const message = form.elements.mensaje;
-const status = document.querySelector("#estadoFormulario");
+// Visor de fotos: al pulsar una foto se abre en grande dentro de un modal de Bootstrap.
+// Sin JavaScript, el enlace sigue funcionando y abre la imagen directamente.
+const modalElement = document.querySelector("#visorFoto");
 
-// Conservamos la validación nativa y comprobamos también los espacios en blanco.
-message.addEventListener("input", () => {
-  message.setCustomValidity("");
-});
+if (modalElement && window.bootstrap) {
+  const modal = new bootstrap.Modal(modalElement);
+  const modalImg = modalElement.querySelector("img");
+  const modalTitle = modalElement.querySelector(".modal-title");
 
-form.addEventListener("input", () => {
-  status.textContent = "";
-  status.classList.remove("alert", "alert-success", "mt-3");
-});
+  document.querySelectorAll("a.js-foto").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      event.preventDefault();
+      const img = link.querySelector("img");
+      const caption = link.closest("figure")?.querySelector("figcaption")?.textContent.trim() ?? img.alt;
+      modalImg.src = link.href;
+      modalImg.alt = img.alt;
+      modalTitle.textContent = caption;
+      modal.show();
+    });
+  });
 
-form.addEventListener("submit", (event) => {
-  // Los campos con errores nativos no llegan al evento submit.
-  event.preventDefault();
+  // Al cerrar se vacía la imagen para que no se vea la anterior al abrir otra.
+  modalElement.addEventListener("hidden.bs.modal", () => {
+    modalImg.removeAttribute("src");
+  });
+}
 
-  if (!message.value.trim()) {
-    message.setCustomValidity("Escribe un mensaje con algún carácter distinto de un espacio.");
-    message.reportValidity();
-    return;
-  }
-
-  form.reset();
-  status.classList.add("alert", "alert-success", "mt-3");
-  status.textContent = "Envío simulado correctamente. El mensaje no se ha enviado a ningún servidor.";
-});
-
-// El formulario solo se puede usar cuando el envío simulado está preparado.
-form.querySelector("fieldset").disabled = false;
+// Año actual en el pie.
+const year = document.querySelector("#anioActual");
+if (year) {
+  year.textContent = new Date().getFullYear();
+}
