@@ -10,12 +10,13 @@ Cuenta cómo ha cambiado la tecnología la forma de trabajar y vender en Burger 
 - `empresa.html`: organización (RBI, Burger King y RBE) y presencia geográfica.
 - `hitos.html`: línea del tiempo con los 7 hitos, el vídeo y la infografía.
 - `restaurante.html`: fotos propias del restaurante y esquema de antes y ahora.
+- `futuro.html`: lo que Burger King está probando con IA y mi propuesta de mejora.
 - `fuentes.html`: fuentes, uso de la IA y créditos de imágenes.
 
 ## Estructura
 
 ```text
-├── index.html, empresa.html, hitos.html, restaurante.html, fuentes.html
+├── index.html, empresa.html, hitos.html, restaurante.html, futuro.html, fuentes.html
 ├── css/style.css   colores de la marca y estilos propios
 ├── js/script.js    visor de fotos (modal de Bootstrap)
 └── img/            logo, fotos propias, infografía y esquemas
